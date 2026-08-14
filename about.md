@@ -34,13 +34,14 @@ permalink: /about/
 
 ## About Me
 
-{{ site.data.bio.description }}
-
-Previously, I completed my B.S. in Applied Mathematics at UCLA and now work as a Generative AI Engineer with Reality AI.
+I'm a Computer Science M.S. candidate at the University of Minnesota. Prior to this, I earned dual B.S. degrees in Applied Mathematics and Economics from UCLA. My professional background spans machine learning engineering and generative AI. As a Generative AI Engineer at Reality AI, I architected scalable, low-latency LLM generation pipelines, implemented semantic search using vector embeddings, and deployed robust MLOps infrastructure. Previously, I developed real-time recommendation systems leveraging spatial and semantic search during my time with the UCLA Office of Advanced Research Computing. I enjoy blending my mathematical foundation with practical software engineering to build efficient, robust AI solutions.
 
 ## Education
 
-### B.S. in Applied Mathematics  
+### M.S. Computer Science
+**University of Minnesota** | *2028 (expected)*
+
+### B.S., Applied Mathematics and B.S., Economics (Double Major) 
 **UCLA** | *2024*
 
 ## Technical Skills
@@ -51,40 +52,40 @@ Previously, I completed my B.S. in Applied Mathematics at UCLA and now work as a
     <div class="skill-tags">
       <span class="skill-tag">C/C++</span>
       <span class="skill-tag">Python</span>
-      <span class="skill-tag">JavaScript</span>
-      <span class="skill-tag">TypeScript</span>
+      <span class="skill-tag">JavaScript/TypeScript</span>
       <span class="skill-tag">SQL</span>
     </div>
   </div>
-  
+
   <div class="skill-category">
     <h3><i class="fas fa-tools"></i> Frameworks & Tools</h3>
     <div class="skill-tags">
-      <span class="skill-tag">TensorFlow</span>
+      <span class="skill-tag">LangGraph</span>
+      <span class="skill-tag">LlamaIndex</span>
+      <span class="skill-tag">FastAPI</span>
+      <span class="skill-tag">Flask</span>
+      <span class="skill-tag">NumPy</span>
+      <span class="skill-tag">Pandas</span>
       <span class="skill-tag">PyTorch</span>
-      <span class="skill-tag">React</span>
-      <span class="skill-tag">Docker</span>
-      <span class="skill-tag">Git</span>
-      <span class="skill-tag">Kubernetes</span>
     </div>
   </div>
   
   <div class="skill-category">
     <h3><i class="fas fa-database"></i> Technologies</h3>
     <div class="skill-tags">
+      <span class="skill-tag">Docker</span>
+      <span class="skill-tag">Google Cloud Platform (GCP)</span>
       <span class="skill-tag">AWS</span>
-      <span class="skill-tag">GCP</span>
-      <span class="skill-tag">PostgreSQL</span>
-      <span class="skill-tag">MongoDB</span>
+      <span class="skill-tag">Git</span>
       <span class="skill-tag">Redis</span>
-      <span class="skill-tag">GraphQL</span>
+      <span class="skill-tag">PostgreSQL</span>
     </div>
   </div>
 </div>
 
 ## Research Interests
 
-My current research interests are focused on sublinear graph algorithms and their applications to real-world network analysis. I am broadly interested in theoretical computer science and data mining, with a special interest in graph algorithms.
+My research centers on advancing foundational artificial intelligence and machine learning to accelerate scientific discovery and engineering design. Drawing on my background in scalable ML architectures and applied predictive modeling, I aim to develop robust frameworks for sequential decision-making under uncertainty. Specifically, I am interested in leveraging Bayesian optimization, safe reinforcement learning, and probabilistic modeling to tackle sample-efficient exploration across complex, high-dimensional design spaces.
 
 ## Projects
 
