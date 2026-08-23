@@ -38,7 +38,7 @@ I'm a Computer Science M.S. candidate at the University of Minnesota. Prior to t
 
 ## Education
 
-### M.S. Computer Science
+### M.S., Computer Science
 **University of Minnesota** | *2028 (expected)*
 
 ### B.S., Applied Mathematics and B.S., Economics (Double Major) 
