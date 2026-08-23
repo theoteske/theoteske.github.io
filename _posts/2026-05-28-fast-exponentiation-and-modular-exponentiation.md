@@ -8,7 +8,7 @@ toc: true
 math: true
 ---
 
-We give an exposition of both the fast exponentiation and modular exponentiation algorithms, then we apply the latter to the LeetCode problem [2438. Range Product Queries of Powers](https://leetcode.com/problems/range-product-queries-of-powers/description/). The solution to this problem presented here differs substantially from the solution provided in the LeetCode editorial while still achieving optimal runtime and memory efficiency.
+I give an exposition of both the fast exponentiation and modular exponentiation algorithms, then we apply the latter to the LeetCode problem [2438. Range Product Queries of Powers](https://leetcode.com/problems/range-product-queries-of-powers/description/). The solution to this problem presented here differs substantially from the solution provided in the LeetCode editorial while still achieving optimal runtime and memory efficiency.
 
 ## Fast Exponentiation
 
@@ -187,27 +187,27 @@ private:
     }
 public:
     vector<int> productQueries(int n, vector<vector<int>>& queries) {
-        // construct powers array
+        // Construct powers array
         vector<int> powers;
         for (int i = 0; i <= 31; ++i) {
             if ((1 << i) & n) powers.push_back(1 << i);
         }
 
-        // construct prefix product array
+        // Construct prefix product array
         const int P = powers.size();
         vector<int> prefix(P + 1, 1);
         for (int i = 1; i <= P; ++i) {
             prefix[i] = (1LL * prefix[i - 1] * powers[i - 1]) % MOD;
         }
 
-        // precompute multiplicative inverses under mod for each value in prefix
+        // Precompute multiplicative inverses under mod for each value in prefix
         vector<int> inverse;
         inverse.reserve(P + 1);
         for (int num : prefix) {
             inverse.push_back(modPower(num, MOD - 2));
         }
 
-        // process queries
+        // Process queries
         const int Q = queries.size();
         vector<int> ans(Q);
         for (int i = 0; i < queries.size(); ++i) {
@@ -218,6 +218,8 @@ public:
     }
 };
 ```
+
+---
 
 ## References
 
