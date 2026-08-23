@@ -50,8 +50,8 @@ I'm a Computer Science M.S. candidate at the University of Minnesota. Prior to t
   <div class="skill-category">
     <h3><i class="fas fa-code"></i> Programming Languages</h3>
     <div class="skill-tags">
-      <span class="skill-tag">C/C++</span>
       <span class="skill-tag">Python</span>
+      <span class="skill-tag">C/C++</span>
       <span class="skill-tag">JavaScript/TypeScript</span>
       <span class="skill-tag">SQL</span>
     </div>
@@ -85,7 +85,7 @@ I'm a Computer Science M.S. candidate at the University of Minnesota. Prior to t
 
 ## Research Interests
 
-My research centers on advancing foundational artificial intelligence and machine learning to accelerate scientific discovery and engineering design. Drawing on my background in scalable ML architectures and applied predictive modeling, I aim to develop robust frameworks for sequential decision-making under uncertainty. Specifically, I am interested in leveraging Bayesian optimization, safe reinforcement learning, and probabilistic modeling to tackle sample-efficient exploration across complex, high-dimensional design spaces.
+My research focuses on building autonomous agents capable of exploring complex, high-dimensional design spaces to advance scientific discovery. I leverage representation learning frameworks to distill raw data into structured latent spaces reflecting underlying state dynamics. By embedding probabilistic models and Bayesian optimization within these manifolds, my work enables agents to rigorously quantify epistemic uncertainty and execute highly sample-efficient exploration.
 
 ## Projects
 
