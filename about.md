@@ -83,10 +83,6 @@ I'm a Computer Science M.S. candidate at the University of Minnesota. Prior to t
   </div>
 </div>
 
-## Research Interests
-
-My research focuses on building autonomous agents capable of exploring complex, high-dimensional design spaces to advance scientific discovery. I leverage representation learning frameworks to distill raw data into structured latent spaces reflecting underlying state dynamics. By embedding probabilistic models and Bayesian optimization within these manifolds, my work enables agents to rigorously quantify epistemic uncertainty and execute highly sample-efficient exploration.
-
 ## Projects
 
 For a complete list of my projects, please visit my [projects page](/projects). You can also find my code on [GitHub](https://github.com/theoteske).
